@@ -1,0 +1,32 @@
+/* ─── Reset & Base ─── */
+*, *::before, *::after {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+:root {
+  --warm: #ff7755;
+  --peach: #ffaa88;
+  --sky: #55aaff;
+  --lavender: #aa77ff;
+  --mint: #44ddbb;
+  --gold: #ffcc44;
+  --bg: #0a0808;
+  --glass: rgba(255, 240, 230, 0.04);
+  --glass-border: rgba(255, 180, 140, 0.12);
+  --text: #f0e8e0;
+  --text-dim: #a09088;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  font-family: 'Space Grotesk', -apple-system, BlinkMacSystemFont, sans-serif;
+  background: var(--bg);
+  color: var(--text);
+  overflow-x: hidden;
+  -webkit-font-smoothing: antialiased;
+}
